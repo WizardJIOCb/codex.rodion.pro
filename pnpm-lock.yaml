@@ -4,6 +4,9 @@ settings:
   autoInstallPeers: true
   excludeLinksFromLockfile: false
 
+overrides:
+  vite: 6.4.6
+
 importers:
 
   .:
@@ -55,8 +58,8 @@ importers:
         specifier: ^19.1.0
         version: 19.2.6(react@19.2.6)
       vite:
-        specifier: ^6.3.5
-        version: 6.4.2(@types/node@22.19.19)(tsx@4.22.0)
+        specifier: 6.4.6
+        version: 6.4.6(@types/node@22.19.19)(tsx@4.22.0)
     devDependencies:
       '@tauri-apps/cli':
         specifier: ^2.0.0
@@ -69,7 +72,7 @@ importers:
         version: 19.2.3(@types/react@19.2.14)
       '@vitejs/plugin-react':
         specifier: ^4.5.0
-        version: 4.7.0(vite@6.4.2(@types/node@22.19.19)(tsx@4.22.0))
+        version: 4.7.0(vite@6.4.6(@types/node@22.19.19)(tsx@4.22.0))
       typescript:
         specifier: ^5.8.3
         version: 5.9.3
@@ -127,7 +130,7 @@ importers:
         version: link:../../packages/protocol
       '@vitejs/plugin-react':
         specifier: ^4.5.0
-        version: 4.7.0(vite@6.4.2(@types/node@22.19.19)(tsx@4.22.0))
+        version: 4.7.0(vite@6.4.6(@types/node@22.19.19)(tsx@4.22.0))
       lucide-react:
         specifier: ^0.511.0
         version: 0.511.0(react@19.2.6)
@@ -141,8 +144,8 @@ importers:
         specifier: ^19.1.0
         version: 19.2.6(react@19.2.6)
       vite:
-        specifier: ^6.3.5
-        version: 6.4.2(@types/node@22.19.19)(tsx@4.22.0)
+        specifier: 6.4.6
+        version: 6.4.6(@types/node@22.19.19)(tsx@4.22.0)
     devDependencies:
       '@types/react':
         specifier: ^19.1.5
@@ -859,7 +862,7 @@ packages:
     resolution: {integrity: sha512-gUu9hwfWvvEDBBmgtAowQCojwZmJ5mcLn3aufeCsitijs3+f2NsrPtlAWIR6OPiqljl96GVCUbLe0HyqIpVaoA==}
     engines: {node: ^14.18.0 || >=16.0.0}
     peerDependencies:
-      vite: ^4.2.0 || ^5.0.0 || ^6.0.0 || ^7.0.0
+      vite: 6.4.6
 
   abstract-logging@2.0.1:
     resolution: {integrity: sha512-2BjRTZxTPvheOvGbBslFSYOUkr+SjPtOnrLP33f+VIWLzezQpZcqVg7ja3L4dBXmzzgwT+a029jRx5PCi3JuiA==}
@@ -1311,8 +1314,8 @@ packages:
   util-deprecate@1.0.2:
     resolution: {integrity: sha512-EPD5q1uXyFxJpCrLnCc1nHnq3gOa6DZBocAIiI2TaSCA7VCJ1UJDMagCzIkXNsUYfD1daK//LTEQ8xiIbrHtcw==}
 
-  vite@6.4.2:
-    resolution: {integrity: sha512-2N/55r4JDJ4gdrCvGgINMy+HH3iRpNIz8K6SFwVsA+JbQScLiC+clmAxBgwiSPgcG9U15QmvqCGWzMbqda5zGQ==}
+  vite@6.4.6:
+    resolution: {integrity: sha512-RtsraAwEG68idOA6iUOoIpOlcSKROnf815aIq9qHTSrDNpLoBrBa12suyfcEd8qn0xwOVQI1Yhm1GbmTjF600A==}
     engines: {node: ^18.0.0 || ^20.0.0 || >=22.0.0}
     hasBin: true
     peerDependencies:
@@ -1896,7 +1899,7 @@ snapshots:
     dependencies:
       '@types/node': 22.19.19
 
-  '@vitejs/plugin-react@4.7.0(vite@6.4.2(@types/node@22.19.19)(tsx@4.22.0))':
+  '@vitejs/plugin-react@4.7.0(vite@6.4.6(@types/node@22.19.19)(tsx@4.22.0))':
     dependencies:
       '@babel/core': 7.29.0
       '@babel/plugin-transform-react-jsx-self': 7.27.1(@babel/core@7.29.0)
@@ -1904,7 +1907,7 @@ snapshots:
       '@rolldown/pluginutils': 1.0.0-beta.27
       '@types/babel__core': 7.20.5
       react-refresh: 0.17.0
-      vite: 6.4.2(@types/node@22.19.19)(tsx@4.22.0)
+      vite: 6.4.6(@types/node@22.19.19)(tsx@4.22.0)
     transitivePeerDependencies:
       - supports-color
 
@@ -2376,7 +2379,7 @@ snapshots:
 
   util-deprecate@1.0.2: {}
 
-  vite@6.4.2(@types/node@22.19.19)(tsx@4.22.0):
+  vite@6.4.6(@types/node@22.19.19)(tsx@4.22.0):
     dependencies:
       esbuild: 0.25.12
       fdir: 6.5.0(picomatch@4.0.4)
